@@ -16,6 +16,8 @@ We will use two json files that represent a graph.
 
 A file with 1000 nodes(vertexes) and a file with 10,000 nodes.
 
+The files are called 1000nodes.json and 10000nodes.json and both are in the data in the ex3 folder.
+
 we will compare the function: save, load, tsp, centerPoint, and shortest_path.
 
 1,000 nodes:
