@@ -50,7 +50,7 @@ Ex3:
 
 every function that isn't on the graph took too much time to be completed(+10 minutes).
 
-https://github.com/sbflk/Ex3_python_oop/blob/master/ex3/ex3_node10000.png
+![](https://github.com/sbflk/Ex3_python_oop/blob/master/ex3/ex3_node10000.png)
 
 
 
