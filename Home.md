@@ -21,30 +21,36 @@ we will compare the function: save, load, tsp, centerPoint, and shortest_path.
 1,000 nodes:
 
 Ex2:
-![](https://github.com/sbflk/Ex3_python_oop/blob/master/ex3/ex2_node1000.png)
-
 
 every function that isn't on the graph took too much time to be completed(+5 minutes).
 
+![](https://github.com/sbflk/Ex3_python_oop/blob/master/ex3/ex2_node1000.png)
+
+
 
 Ex3:
+
+every function that isn't on the graph took too much time to be completed(+10 minutes).
+
 ![](https://github.com/sbflk/Ex3_python_oop/blob/master/ex3/ex2_node10000.png)
 
 
-every function that isn't on the graph took too much time to be completed(+10 minutes).
+
 
 10,000:
 
 Ex2:
 
+every function that isn't on the graph took too much time to be completed(+5 minutes).
+
 ![](https://github.com/sbflk/Ex3_python_oop/blob/master/ex3/ex3_node1000.png)
 
-every function that isn't on the graph took too much time to be completed(+5 minutes).
 
 Ex3:
 
+every function that isn't on the graph took too much time to be completed(+10 minutes).
+
 https://github.com/sbflk/Ex3_python_oop/blob/master/ex3/ex3_node10000.png
 
-every function that isn't on the graph took too much time to be completed(+10 minutes).
 
 
